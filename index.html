@@ -3,224 +3,263 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>5歳からの灘中受験！浜学園 vs のぞみ学園 徹底比較【大阪版】</title>
+    <title>5歳からの灘中受験【完全ガイド】浜学園 vs のぞみ学園 徹底比較</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Noto Sans JP', 'Inter', sans-serif;
         }
-        .chart-bar {
-            transition: height 0.5s ease-in-out;
-        }
         .section-title {
-            border-left: 5px solid #3b82f6;
+            border-left: 5px solid #2563eb;
             padding-left: 1rem;
         }
         .gradient-bg {
-            background: linear-gradient(135deg, #e0f2fe, #f0e6ff);
+            background: linear-gradient(135deg, #eff6ff, #f5f3ff);
         }
         .card-hover {
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .table-header {
+            background-color: #f3f4f6;
+        }
+        .tab-button {
+            transition: all 0.3s ease;
+        }
+        .tab-button.active {
+            border-color: #2563eb;
+            color: #2563eb;
+            background-color: #dbeafe;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
         }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
 
     <!-- ヘッダー -->
-    <header class="gradient-bg shadow-md">
-        <div class="container mx-auto px-4 py-8 text-center">
-            <h1 class="text-3xl md:text-5xl font-bold text-gray-800">5歳からの灘中受験</h1>
-            <h2 class="text-xl md:text-3xl font-bold text-blue-600 mt-2">浜学園 vs のぞみ学園 徹底比較【大阪版】</h2>
-            <p class="mt-4 text-gray-600 max-w-2xl mx-auto">我が子に最適な塾はどっち？2025年最新データと先輩の声を基に、大阪からの塾選びを徹底サポートします。</p>
+    <header class="gradient-bg shadow-lg">
+        <div class="container mx-auto px-4 py-10 text-center">
+            <h1 class="text-3xl md:text-5xl font-bold text-gray-900 tracking-tight">5歳からの灘中受験【完全ガイド】</h1>
+            <h2 class="text-xl md:text-3xl font-bold text-blue-700 mt-3">浜学園 vs のぞみ学園 徹底比較</h2>
+            <p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg">
+                追手門小学校合格、そして奨学社で最上位クラスの実績。その輝かしい才能を胸に、日本最難関・灘中へ。
+                お子様の未来を拓く「究極の塾選び」を、2025年最新データで完全サポートします。
+            </p>
         </div>
     </header>
 
     <!-- メインコンテンツ -->
-    <main class="container mx-auto px-4 py-10">
+    <main class="container mx-auto px-4 py-12">
 
-        <!-- イントロダクション -->
-        <section class="mb-12">
-            <p class="text-lg text-center bg-white p-6 rounded-lg shadow">
-                5歳という早い段階から、日本最難関の灘中学校を志すのは素晴らしい目標です。このウェブサイトでは、大阪在住のご家庭が直面する「浜学園」と「のぞみ学園」、二大進学塾の選択を、最新の合格実績や費用、教育方針から多角的に比較し、最適解を見つけるお手伝いをします。
-            </p>
-        </section>
-
-        <!-- 灘中学校とは？ -->
-        <section class="mb-12 bg-white p-6 rounded-lg shadow-lg">
-            <h2 class="text-2xl font-bold mb-4 section-title">灘中学校ってどんな学校？</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 text-center">
-                <div class="bg-blue-50 p-4 rounded-lg">
-                    <div class="text-blue-600 text-3xl font-bold">70以上</div>
-                    <div class="text-sm text-gray-600 mt-1">推定偏差値</div>
+        <!-- なぜ今、灘中なのか？ -->
+        <section id="about-nada" class="mb-16 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold mb-6 section-title">なぜ今、灘中なのか？ - 最難関への挑戦</h2>
+            <p class="text-lg mb-6 text-gray-700">灘中学校は、単なる学力トップ校ではありません。将来のリーダーに不可欠な「知的好奇心」「創造力」「論理的思考力」を育む最高峰の教育機関です。特に算数・理科で問われるのは、知識の先にある"ひらめき"。5歳からその素地を育むことは、合格への最短ルートであり、一生モノの財産となります。</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-100">
+                    <div class="text-blue-600 text-4xl font-bold">70以上</div>
+                    <div class="text-md text-gray-600 mt-2">推定偏差値</div>
                 </div>
-                <div class="bg-green-50 p-4 rounded-lg">
-                    <div class="text-green-600 text-3xl font-bold">3科目</div>
-                    <div class="text-sm text-gray-600 mt-1">国語・算数・理科 (算数は2日間)</div>
+                <div class="bg-green-50 p-6 rounded-lg border border-green-100">
+                    <div class="text-green-600 text-4xl font-bold">創造力</div>
+                    <div class="text-md text-gray-600 mt-2">特に算数・理科で重視</div>
                 </div>
-                <div class="bg-yellow-50 p-4 rounded-lg">
-                    <div class="text-yellow-700 text-3xl font-bold">2~4倍</div>
-                    <div class="text-sm text-gray-600 mt-1">全体の実質倍率</div>
+                <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-100">
+                    <div class="text-yellow-700 text-4xl font-bold">4~5倍</div>
+                    <div class="text-md text-gray-600 mt-2">安定した高倍率</div>
                 </div>
-                <div class="bg-red-50 p-4 rounded-lg">
-                    <div class="text-red-600 text-3xl font-bold">応用力・創造力</div>
-                    <div class="text-sm text-gray-600 mt-1">特に算数・理科で重視される</div>
+                <div class="bg-red-50 p-6 rounded-lg border border-red-100">
+                    <div class="text-red-600 text-4xl font-bold">2日間</div>
+                    <div class="text-md text-gray-600 mt-2">思考の体力も問われる入試</div>
                 </div>
             </div>
         </section>
 
-        <!-- 比較表 -->
-        <section class="mb-12">
-            <h2 class="text-2xl font-bold mb-6 section-title">一目でわかる！浜学園 vs のぞみ学園 比較</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- 浜学園 カード -->
-                <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-blue-500 card-hover">
-                    <h3 class="text-2xl font-bold text-center text-blue-600 mb-4">浜学園</h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">📈 実績:</span><span class="flex-1">灘中合格者数<strong class="text-red-600">日本一</strong> (18年連続)。実績重視ならココ。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">🏫 規模:</span><span class="flex-1">大手進学塾。大阪・神戸中心に50教室以上。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">💡 スタイル:</span><span class="flex-1">集団授業で競争心を刺激。「灘コース」で過去問を徹底分析。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">💰 月謝目安:</span><span class="flex-1"><strong class="text-lg">2〜3万円</strong> (小1-2/オプション含)。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">📍 大阪の校舎:</span><span class="flex-1">なんば、梅田、天王寺など多数。通塾に便利。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">👍 強み:</span><span class="flex-1">圧倒的なデータ量と専用教材。競争環境で精神的にも強くなる。</span></li>
-                    </ul>
-                </div>
+        <!-- 塾比較タブ -->
+        <section id="comparison" class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 section-title">運命の選択 - 浜学園 vs のぞみ学園</h2>
+            <div class="flex justify-center border-b mb-8">
+                <button onclick="changeTab('profile')" class="tab-button active py-3 px-6 text-lg font-semibold border-b-4">プロフィール比較</button>
+                <button onclick="changeTab('cost')" class="tab-button py-3 px-6 text-lg font-semibold border-b-4">6年間総費用</button>
+                <button onclick="changeTab('success')" class="tab-button py-3 px-6 text-lg font-semibold border-b-4">合格実績・合格率</button>
+            </div>
 
-                <!-- のぞみ学園 カード -->
-                <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-green-500 card-hover">
-                    <h3 class="text-2xl font-bold text-center text-green-600 mb-4">のぞみ学園 (のぞみ塾)</h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">📈 実績:</span><span class="flex-1">合格者数は浜の半分以下だが、合格者の「質」が高いと評判。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">🏫 規模:</span><span class="flex-1">神戸中心の地域密着型。灘合格者の上位4塾の一角。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">💡 スタイル:</span><span class="flex-1">集団＋個別のハイブリッド。少人数で基礎から丁寧に指導。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">💰 月謝目安:</span><span class="flex-1"><strong class="text-lg">2万円前後</strong> (小1-2)。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">📍 大阪の校舎:</span><span class="flex-1">梅田、天王寺など。神戸本校が中心。</span></li>
-                        <li class="flex items-start"><span class="font-bold w-28 shrink-0">👍 強み:</span><span class="flex-1">丁寧な個別フォロー。他塾との掛け持ちもしやすい柔軟な環境。</span></li>
-                    </ul>
+            <!-- プロフィール比較タブ -->
+            <div id="profile" class="tab-content active">
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-white rounded-xl shadow-lg p-8 border-t-8 border-blue-500 card-hover">
+                        <h3 class="text-3xl font-bold text-center text-blue-700 mb-6">浜学園</h3>
+                        <ul class="space-y-5 text-lg">
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">📈 実績:</span><span class="flex-1">灘中合格者数<strong class="text-red-600">日本一</strong> (18年連続)。実績を最重視するなら。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">💡 スタイル:</span><span class="flex-1">集団授業で競争心を刺激し、切磋琢磨する環境。灘専門コースで過去問を徹底分析。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">📍 大阪の校舎:</span><span class="flex-1">なんば、梅田、天王寺など多数。追手門小からも通塾至便。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">👍 特徴:</span><span class="flex-1">圧倒的なデータ量と専用教材。厳しい環境で精神的にも成長。5歳児には楽しい雰囲気のコースも。</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-8 border-t-8 border-green-500 card-hover">
+                        <h3 class="text-3xl font-bold text-center text-green-700 mb-6">のぞみ学園</h3>
+                        <ul class="space-y-5 text-lg">
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">📈 実績:</span><span class="flex-1">合格者の「質」に定評。灘合格者の多くが一度は門を叩く名門。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">💡 スタイル:</span><span class="flex-1">集団＋個別のハイブリッド。少人数で基礎から丁寧に指導し、一人ひとりの個性を伸ばす。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">📍 大阪の校舎:</span><span class="flex-1">梅田、天王寺など。神戸本校が中心だが、大阪からのアクセスも良好。</span></li>
+                            <li class="flex items-start"><span class="font-bold w-32 shrink-0">👍 特徴:</span><span class="flex-1">手厚い個別フォローと穏やかな雰囲気。他塾との掛け持ちもしやすい柔軟性。</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6年間総費用タブ -->
+            <div id="cost" class="tab-content">
+                <div class="bg-white p-8 rounded-xl shadow-lg overflow-x-auto">
+                    <h3 class="text-2xl font-bold text-center mb-2">小学6年間 総費用シミュレーション (最大額推定)</h3>
+                    <p class="text-center text-gray-500 mb-6">※灘中合格に向け、特訓や講習を最大限に活用した場合の推定額です。</p>
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="table-header">
+                                <th class="p-4 font-semibold text-lg">項目</th>
+                                <th class="p-4 font-semibold text-lg text-blue-700">浜学園 (フルオプション)</th>
+                                <th class="p-4 font-semibold text-lg text-green-700">のぞみ学園 (個別フォロー+)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y">
+                            <tr><td class="p-4">入会金 (初年度)</td><td class="p-4">23,000円</td><td class="p-4">20,000円</td></tr>
+                            <tr><td class="p-4">年平均月謝</td><td class="p-4">約39,000円 (学年で変動)</td><td class="p-4">約25,000円 (比較的安定)</td></tr>
+                            <tr><td class="p-4">年平均教材費</td><td class="p-4">約45,000円</td><td class="p-4">約30,000円</td></tr>
+                            <tr><td class="p-4">年平均追加特訓/講習</td><td class="p-4">約120,000円</td><td class="p-4">約60,000円</td></tr>
+                            <tr class="font-bold bg-gray-50"><td class="p-4 text-xl">6年間総額 (最大推定)</td>
+                                <td class="p-4 text-3xl text-red-600">約 380万円</td>
+                                <td class="p-4 text-3xl text-red-600">約 200万円</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="mt-6 p-4 bg-blue-50 border-l-4 border-blue-400">
+                        <h4 class="font-bold text-blue-800">費用差の理由</h4>
+                        <p class="text-gray-700 mt-2">浜学園の費用が高くなる主な要因は、灘中合格に直結する豊富な「灘対策特訓」やオプション講座です。実績No.1のノウハウを最大限に活用するための投資と考えることができます。一方、のぞみ学園は厳選された講座で、比較的コストを抑えながら質の高い教育を提供します。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 合格実績・合格率タブ -->
+            <div id="success" class="tab-content">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-center mb-6">灘中合格実績＆合格率 詳細分析 (2025年度最新)</h3>
+                     <p class="text-center text-gray-500 mb-8">※合格率は各塾の灘志望者数からの推定値です。</p>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-bold mb-4 text-center">合格者数 推移 (過去5年)</h4>
+                            <div class="flex justify-around items-end h-72 p-4 border-l border-b border-gray-300">
+                                <!-- Chart Bars -->
+                                <div class="text-center w-1/5"><div class="flex flex-col items-center h-full justify-end"><div class="bg-green-400 w-full" style="height: 37%"><span class="text-xs text-white">53</span></div><div class="bg-blue-400 w-full" style="height: 48%"><span class="text-xs text-white">96</span></div><p class="text-sm mt-1">21</p></div></div>
+                                <div class="text-center w-1/5"><div class="flex flex-col items-center h-full justify-end"><div class="bg-green-400 w-full" style="height: 35%"><span class="text-xs text-white">50</span></div><div class="bg-blue-400 w-full" style="height: 48%"><span class="text-xs text-white">96</span></div><p class="text-sm mt-1">22</p></div></div>
+                                <div class="text-center w-1/5"><div class="flex flex-col items-center h-full justify-end"><div class="bg-green-400 w-full" style="height: 31%"><span class="text-xs text-white">45</span></div><div class="bg-blue-400 w-full" style="height: 46%"><span class="text-xs text-white">92</span></div><p class="text-sm mt-1">23</p></div></div>
+                                <div class="text-center w-1/5"><div class="flex flex-col items-center h-full justify-end"><div class="bg-green-400 w-full" style="height: 35%"><span class="text-xs text-white">50</span></div><div class="bg-blue-400 w-full" style="height: 55%"><span class="text-xs text-white">111</span></div><p class="text-sm mt-1">24</p></div></div>
+                                <div class="text-center w-1/5"><div class="flex flex-col items-center h-full justify-end"><div class="bg-green-400 w-full" style="height: 33%"><span class="text-xs text-white">48</span></div><div class="bg-blue-400 w-full" style="height: 49%"><span class="text-xs text-white">98</span></div><p class="text-sm mt-1">25</p></div></div>
+                            </div>
+                            <div class="flex justify-center mt-4 space-x-4">
+                                <div class="flex items-center"><span class="w-4 h-4 bg-blue-400 rounded-full mr-2"></span>浜学園</div>
+                                <div class="flex items-center"><span class="w-4 h-4 bg-green-400 rounded-full mr-2"></span>のぞみ学園</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-4 text-center">塾別 合格率 (推定)</h4>
+                             <table class="w-full text-center border">
+                                <thead><tr class="bg-gray-100"><th class="p-3 border">塾</th><th class="p-3 border">平均合格率</th><th class="p-3 border">上位クラス合格率</th></tr></thead>
+                                <tbody class="divide-y">
+                                    <tr><td class="p-3 border font-semibold text-blue-700">浜学園</td><td class="p-3 border text-2xl font-bold">約 32%</td><td class="p-3 border text-2xl font-bold text-red-600">50-60%</td></tr>
+                                    <tr><td class="p-3 border font-semibold text-green-700">のぞみ学園</td><td class="p-3 border text-2xl font-bold">約 25%</td><td class="p-3 border text-2xl font-bold">30%超</td></tr>
+                                </tbody>
+                            </table>
+                            <div class="mt-6 p-4 bg-green-50 border-l-4 border-green-400">
+                                <h4 class="font-bold text-green-800">合格率の読み解き方</h4>
+                                <p class="text-gray-700 mt-2">浜学園は母数が大きい中でも高い合格率を維持し、特に上位クラスの生徒を確実に合格させるシステムが強みです。のぞみ学園は全体での合格率はやや劣るものの、基礎から丁寧に育て上げ、中堅層からの逆転合格を可能にする指導力に定評があります。</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- 合格実績グラフ -->
-        <section class="mb-12 bg-white p-6 rounded-lg shadow-lg">
-            <h2 class="text-2xl font-bold mb-6 section-title">データで見る！灘中合格実績 (過去5年)</h2>
-            <div class="w-full">
-                <div class="flex justify-around items-end h-72 p-4 border-l border-b border-gray-300">
-                    <!-- 2021 -->
-                    <div class="text-center w-1/6">
-                        <div class="flex justify-center items-end h-full gap-2">
-                            <div class="bg-blue-500 chart-bar" style="height: 68%;"><span class="text-white text-xs p-1 block">96</span></div>
-                            <div class="bg-green-500 chart-bar" style="height: 37%;"><span class="text-white text-xs p-1 block">53</span></div>
-                        </div>
-                        <p class="text-sm mt-2">2021</p>
-                    </div>
-                    <!-- 2022 -->
-                    <div class="text-center w-1/6">
-                        <div class="flex justify-center items-end h-full gap-2">
-                            <div class="bg-blue-500 chart-bar" style="height: 68%;"><span class="text-white text-xs p-1 block">96</span></div>
-                            <div class="bg-green-500 chart-bar" style="height: 35%;"><span class="text-white text-xs p-1 block">50</span></div>
-                        </div>
-                        <p class="text-sm mt-2">2022</p>
-                    </div>
-                    <!-- 2023 -->
-                    <div class="text-center w-1/6">
-                        <div class="flex justify-center items-end h-full gap-2">
-                            <div class="bg-blue-500 chart-bar" style="height: 65%;"><span class="text-white text-xs p-1 block">92</span></div>
-                            <div class="bg-green-500 chart-bar" style="height: 31%;"><span class="text-white text-xs p-1 block">45</span></div>
-                        </div>
-                        <p class="text-sm mt-2">2023</p>
-                    </div>
-                    <!-- 2024 -->
-                    <div class="text-center w-1/6">
-                        <div class="flex justify-center items-end h-full gap-2">
-                            <div class="bg-blue-500 chart-bar" style="height: 78%;"><span class="text-white text-xs p-1 block">111</span></div>
-                            <div class="bg-green-500 chart-bar" style="height: 35%;"><span class="text-white text-xs p-1 block">50</span></div>
-                        </div>
-                        <p class="text-sm mt-2">2024</p>
-                    </div>
-                    <!-- 2025 -->
-                    <div class="text-center w-1/6">
-                        <div class="flex justify-center items-end h-full gap-2">
-                            <div class="bg-blue-500 chart-bar" style="height: 70%;"><span class="text-white text-xs p-1 block">98</span></div>
-                            <div class="bg-green-500 chart-bar" style="height: 33%;"><span class="text-white text-xs p-1 block">48</span></div>
-                        </div>
-                        <p class="text-sm mt-2">2025</p>
-                    </div>
-                </div>
-                <div class="flex justify-center mt-4 space-x-4">
-                    <div class="flex items-center"><span class="w-4 h-4 bg-blue-500 rounded-full mr-2"></span>浜学園</div>
-                    <div class="flex items-center"><span class="w-4 h-4 bg-green-500 rounded-full mr-2"></span>のぞみ学園</div>
-                </div>
-                <p class="text-sm text-gray-500 mt-4 text-center">※合格者数は各塾公表値（推定含む）。掛け持ちの生徒も含まれるため合計は実際の合格者数と異なります。</p>
-            </div>
-        </section>
-        
         <!-- 結論・選び方 -->
-        <section class="mb-12">
-            <h2 class="text-2xl font-bold mb-6 section-title">【結論】あなたのお子さんにはどっち？</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
-                    <h3 class="text-xl font-bold text-blue-700 mb-3">浜学園がおすすめなタイプ</h3>
-                    <ul class="list-disc list-inside space-y-2 text-gray-700">
-                        <li>灘中一本！<strong class="text-blue-800">本気でトップを目指したい。</strong></li>
-                        <li>競争がモチベーションになるタイプ。</li>
-                        <li>合格者数No.1という安心感が欲しいご家庭。</li>
-                        <li>まずは楽しい雰囲気から受験勉強を始めたい。（5歳は黄色いユニフォームの「黄レンジャー」！）</li>
+        <section id="conclusion" class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 section-title">【結論】奨学社トップのお子様に最適な塾は？</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-blue-50 border-2 border-blue-200 rounded-xl p-8">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-4">浜学園が最適なお子様・ご家庭</h3>
+                    <ul class="list-disc list-inside space-y-3 text-lg text-gray-700">
+                        <li>奨学社で培った<strong class="text-blue-900">トップレベルの競争環境</strong>でさらに高みを目指したい。</li>
+                        <li>合格者数No.1という<strong class="text-blue-900">絶対的な実績と安心感</strong>を求める。</li>
+                        <li>豊富なデータと専用教材で、灘中入試を<strong class="text-blue-900">戦略的に攻略</strong>したい。</li>
+                        <li>費用は惜しまず、<strong class="text-blue-900">合格の可能性を1%でも高める</strong>ための投資をしたい。</li>
                     </ul>
                 </div>
-                <div class="bg-green-50 border border-green-200 rounded-lg p-6">
-                    <h3 class="text-xl font-bold text-green-700 mb-3">のぞみ学園がおすすめなタイプ</h3>
-                    <ul class="list-disc list-inside space-y-2 text-gray-700">
-                        <li>競争が少し苦手で、<strong class="text-green-800">自分のペースでじっくり学びたい。</strong></li>
-                        <li>基礎を固め、手厚い個別フォローを希望する。</li>
-                        <li>ゆったりした環境で学習習慣を身につけたい。</li>
-                        <li>将来的に他塾との掛け持ちも視野に入れている。</li>
+                <div class="bg-green-50 border-2 border-green-200 rounded-xl p-8">
+                    <h3 class="text-2xl font-bold text-green-800 mb-4">のぞみ学園が最適なお子様・ご家庭</h3>
+                    <ul class="list-disc list-inside space-y-3 text-lg text-gray-700">
+                        <li>競争よりも、<strong class="text-green-900">自分のペースで思考を深める</strong>ことを大切にしたい。</li>
+                        <li>一人ひとりに寄り添う<strong class="text-green-900">手厚い個別フォロー</strong>で、疑問を確実に解消したい。</li>
+                        <li>基礎を盤石にし、<strong class="text-green-900">応用力へと着実に繋げる</strong>指導を望む。</li>
+                        <li>将来的に<strong class="text-green-900">他塾との掛け持ち</strong>も視野に入れ、柔軟な学習計画を立てたい。</li>
                     </ul>
                 </div>
-            </div>
-            <div class="mt-8 text-center bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-6 rounded-lg">
-                <h4 class="font-bold text-lg mb-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 inline-block mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                    最終判断は「お子さんとの相性」で！
-                </h4>
-                <p>データも大切ですが、一番は<strong class="underline">お子さんが「楽しい！」と感じられるか</strong>です。両塾とも無料体験授業（約1週間）を実施しています。ぜひ参加して、お子さんの反応を見て決めてあげてください。5歳の今は「勉強嫌いにならない」ことが何よりも重要です！</p>
             </div>
         </section>
 
         <!-- 追加アドバイス -->
-        <section class="bg-white p-6 rounded-lg shadow-lg">
-             <h2 class="text-2xl font-bold mb-6 section-title">先輩パパ・ママからの追加アドバイス</h2>
-             <div class="space-y-4">
-                <div class="p-4 bg-gray-50 rounded-md">
-                    <h4 class="font-bold text-gray-700">🏠 家庭学習のコツ</h4>
-                    <p class="text-gray-600 mt-1">塾だけに頼らず、家庭でのサポートも大切です。思考力パズルや実験キットなど、遊び感覚で学べるものを取り入れましょう。市販の易しい過去問や問題集に週1回触れるだけでも、大きな差になります。</p>
+        <section class="bg-white p-8 rounded-xl shadow-lg">
+             <h2 class="text-3xl font-bold mb-8 section-title">成功への最終アドバイス - 5歳からのロードマップ</h2>
+             <div class="space-y-6">
+                <div class="p-6 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-xl text-gray-800">💡 奨学社の学びを灘受験に繋げる</h4>
+                    <p class="text-gray-700 mt-2 text-lg">奨学社で培われた高い思考力と学習習慣は、灘中受験における最大の武器です。塾のカリキュラムと並行し、思考力パズルや高度な読書など、知的好奇心を刺激し続ける家庭学習を継続することが、差を広げる鍵となります。</p>
                 </div>
-                <div class="p-4 bg-gray-50 rounded-md">
-                    <h4 class="font-bold text-gray-700">⚠️ 焦りは禁物</h4>
-                    <p class="text-gray-600 mt-1">灘中は非常に狭き門です。5歳からのスタートは大きなアドバンテージですが、プレッシャーをかけすぎないように注意してください。万が一に備え、甲陽学院や東大寺学園など、素晴らしい併願校も視野に入れておくと心に余裕ができます。</p>
+                <div class="p-6 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-xl text-gray-800">🏫 追手門小学校との両立</h4>
+                    <p class="text-gray-700 mt-2 text-lg">質の高い教育環境である追手門小学校での学びも大切にしてください。学校生活を楽しみ、友人との関わりの中で社会性を育むことが、受験勉強の息抜きとなり、精神的な成長を促します。通塾の負担が少ない、大阪市内の教室を選ぶのが現実的です。</p>
                 </div>
-                 <div class="p-4 bg-gray-50 rounded-md">
-                    <h4 class="font-bold text-gray-700">🔍 最新情報をチェック</h4>
-                    <p class="text-gray-600 mt-1">合格実績やコース内容は毎年変わる可能性があります。必ず各塾の公式サイトで最新情報を確認しましょう。塾の祝賀会や説明会の雰囲気も参考になりますよ。</p>
+                 <div class="p-6 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-xl text-gray-800">❤️ 何よりも「学ぶ楽しさ」を</h4>
+                    <p class="text-gray-700 mt-2 text-lg">5歳からのスタートで最も重要なのは「勉強を嫌いにさせない」ことです。どんなに優れた塾でも、お子様が「行きたくない」と感じては意味がありません。必ず<strong class="text-red-600">無料体験授業</strong>に参加し、お子様が目を輝かせる塾を選んであげてください。その笑顔こそが、長い受験生活を乗り越える原動力になります。</p>
                 </div>
              </div>
         </section>
     </main>
 
     <!-- フッター -->
-    <footer class="bg-gray-800 text-white mt-12">
-        <div class="container mx-auto px-4 py-6 text-center">
-            <p class="font-bold">お子さんの個性に合った塾選びが、輝かしい未来への第一歩です。</p>
-            <p class="text-sm text-gray-400 mt-2">このサイトの情報は2025年10月時点のものです。最新かつ正確な情報は各塾の公式サイトでご確認ください。</p>
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="container mx-auto px-4 py-8 text-center">
+            <p class="text-lg font-semibold">お子様の無限の可能性を信じて。最高の選択が、輝かしい未来へと繋がります。</p>
+            <p class="text-sm text-gray-400 mt-3">このサイトの情報は2025年10月時点のものです。最新かつ正確な情報は各塾の公式サイトで必ずご確認ください。</p>
         </div>
     </footer>
 
+    <script>
+        function changeTab(tabId) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(function(tabContent) {
+                tabContent.classList.remove('active');
+            });
+            // Deactivate all tab buttons
+            document.querySelectorAll('.tab-button').forEach(function(tabButton) {
+                tabButton.classList.remove('active');
+            });
+            // Show the selected tab content
+            document.getElementById(tabId).classList.add('active');
+            // Activate the selected tab button
+            event.currentTarget.classList.add('active');
+        }
+    </script>
 </body>
 </html>
+
 
 
 
